@@ -1,0 +1,55 @@
+.formList{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 100;
+
+    &-modal{
+        border: 2px solid blue;
+        background-color: white;
+        padding: 15px;
+        border-radius: 15px;
+
+
+        &-forma{
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+
+            .form-title{
+                text-transform: capitalize;
+                padding: 10px 0;
+            }
+
+            &-lab{
+                display: flex;
+                flex-direction: column;
+                padding: 10px 0;
+
+                &-sp{
+                    text-transform: capitalize;
+                    margin: 5px 0;
+                }
+
+
+                &-inp{
+                        padding: 5px 3px;
+                        border-radius: 10px;
+                        border: 1px solid blue;
+                        outline: none;
+                        text-transform: capitalize;
+                    }
+            }
+
+            button{
+                margin: 10px auto;
+            }
+        }
+    }
+}

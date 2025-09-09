@@ -1,0 +1,27 @@
+.cardList{
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 10px;
+    padding: 15px;
+
+    &-card{
+        border: 2px solid blue;
+        border-radius: 10px;
+        padding: 10px;
+        background-color: rgba(175, 214, 226, 0.199);
+
+        &-text{
+            text-transform: capitalize;
+            padding: 5px 0;
+
+            &-sp{
+                font-weight: bold;
+            }
+        }
+
+        .card-btn{
+            margin: 10px auto;
+        }
+
+    }
+}
